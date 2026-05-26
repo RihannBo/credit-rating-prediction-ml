@@ -205,6 +205,3 @@ Evaluation metrics: accuracy, precision, recall, macro F1, and macro PR-AUC.
 
 ---
 
-## License
-
-Academic / internal use — add your license here if needed.
